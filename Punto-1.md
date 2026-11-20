@@ -93,3 +93,5 @@ El siguiente esquema representa la estructura monolítica acoplada identificada 
 
 
 ## 📄 5. Entregables Asociados a esta Actividad
+[actividad1.pdf](https://github.com/user-attachments/files/35126999/actividad1.pdf)
+
