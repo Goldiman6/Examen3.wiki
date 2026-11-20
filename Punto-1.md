@@ -1,8 +1,7 @@
 # 🔍 Actividad 1: Análisis del Proyecto Original y Diagnóstico Arquitectónico
 
 **Autor:** Jostin Santiago Perez Agudelo  
-**Institución:** Politécnico Grancolombiano  
-**Materia:** Paradigmas de Programación / Arquitectura de Software  
+**Institución:** Politécnico Grancolombiano   
 **Repositorio Base:** [WolframDev/ParadigmasExamen2](https://github.com/WolframDev/ParadigmasExamen2)  
 **Fork del Proyecto:** [Goldiman6/ParadigmasExamen2](https://github.com/Goldiman6/ParadigmasExamen2)  
 
