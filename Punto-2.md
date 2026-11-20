@@ -107,6 +107,6 @@ Contiene las entidades e invariantes clínicas esenciales:
 
 ## 📄 5. Entregables Asociados a esta Actividad
 
-<img width="1458" height="959" alt="Diagrama Dominio Refactorizacion" src="https://github.com/user-attachments/assets/d6901e77-fb80-448f-a43f-2102ddd06acd" />
-<img width="1586" height="619" alt="Diagrama Arquitectura Refactorizacion" src="https://github.com/user-attachments/assets/8b416de2-9f6b-458d-b424-62eb233be2bb" />
+<img width="70%" height="70%" alt="Diagrama Dominio Refactorizacion" src="https://github.com/user-attachments/assets/d6901e77-fb80-448f-a43f-2102ddd06acd" />
+<img width="70%" height="70%" alt="Diagrama Arquitectura Refactorizacion" src="https://github.com/user-attachments/assets/8b416de2-9f6b-458d-b424-62eb233be2bb" />
 
